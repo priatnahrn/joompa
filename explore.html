@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Communities - JOOMPA</title>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <!-- Material Symbols -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/explore.css">
+</head>
+
+<body class="explore-page">
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container navbar__container">
+            <a href="index.html" class="navbar__brand">
+                <div class="navbar__logo-icon">
+                    <span class="material-symbols-outlined">groups</span>
+                </div>
+                <h2 class="navbar__logo-text">JOOMPA</h2>
+            </a>
+
+            <div class="navbar__links">
+                <a href="index.html" class="navbar__link">Home</a>
+                <a href="explore.html" class="navbar__link active" style="color: var(--color-primary-500);">Explore</a>
+                <a href="stories.html" class="navbar__link">Stories</a>
+                <a href="about.html" class="navbar__link">About</a>
+            </div>
+
+            <a href="register.html" class="btn btn--primary navbar__cta">Join Now</a>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="explore-header">
+        <div class="container">
+            <h1 class="explore-title">Discover Your Tribe</h1>
+            <p class="explore-subtitle">Browse hundreds of active communities waiting for someone exactly like you.</p>
+        </div>
+    </header>
+
+    <!-- Search Section -->
+    <div class="explore-search-container">
+        <div class="explore-search-box">
+            <div class="search-icon-box">
+                <span class="material-symbols-outlined">search</span>
+            </div>
+            <input type="text" class="explore-search-input" placeholder="Search communities (e.g. 'Hiking', 'Anime')">
+            <button class="explore-search-btn">Search</button>
+        </div>
+    </div>
+
+    <main class="container explore-main">
+        <!-- Filters -->
+        <div class="explore-filters">
+            <button class="filter-chip filter-chip--active">All</button>
+            <button class="filter-chip">
+                <span class="material-symbols-outlined" style="font-size: 18px;">sports_esports</span> Gaming
+            </button>
+            <button class="filter-chip">
+                <span class="material-symbols-outlined" style="font-size: 18px;">brush</span> Art & Design
+            </button>
+            <button class="filter-chip">
+                <span class="material-symbols-outlined" style="font-size: 18px;">music_note</span> Music
+            </button>
+            <button class="filter-chip">
+                <span class="material-symbols-outlined" style="font-size: 18px;">code</span> Tech
+            </button>
+            <button class="filter-chip">
+                <span class="material-symbols-outlined" style="font-size: 18px;">hiking</span> Outdoors
+            </button>
+        </div>
+
+        <!-- Grid -->
+        <div class="communities-grid">
+            <!-- Card 1 -->
+            <div class="community-card">
+                <div class="card-banner">
+                    <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?q=80&w=600&auto=format&fit=crop"
+                        alt="Gaming">
+                    <div class="card-banner-overlay">
+                        <span class="card-badge">Gaming</span>
+                        <span class="card-badge">Online</span>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <div class="card-header">
+                        <div>
+                            <h3 class="card-title">Retro Gamers ID</h3>
+                            <div class="card-meta">
+                                <span class="material-symbols-outlined" style="font-size: 16px;">location_on</span>
+                                Jakarta & Online
+                            </div>
+                        </div>
+                    </div>
+                    <p class="card-desc">For lovers of pixel art, 8-bit music, and classic consoles. Weekly speedrun
+                        challenges & chill discord nights.</p>
+                    <div class="card-stats">
+                        <div class="stat-item">
+                            <span class="stat-val">12.5k</span>
+                            <span class="stat-label">Members</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-val">Very Active</span>
+                            <span class="stat-label">Activity</span>
+                        </div>
+                    </div>
+                    <div class="card-actions">
+                        <button class="btn btn--primary btn-join">Join Community</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="community-card">
+                <div class="card-banner">
+                    <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?q=80&w=600&auto=format&fit=crop"
+                        alt="Hiking">
+                    <div class="card-banner-overlay">
+                        <span class="card-badge">Outdoors</span>
+                        <span class="card-badge">Meetups</span>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <div class="card-header">
+                        <div>
+                            <h3 class="card-title">Weekend Hikers</h3>
+                            <div class="card-meta">
+                                <span class="material-symbols-outlined" style="font-size: 16px;">location_on</span>
+                                Bandung
+                            </div>
+                        </div>
+                    </div>
+                    <p class="card-desc">No peak too high! We organize bi-weekly hikes around West Java. Beginners
+                        welcome, good vibes mandatory.</p>
+                    <div class="card-stats">
+                        <div class="stat-item">
+                            <span class="stat-val">4.2k</span>
+                            <span class="stat-label">Members</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-val">Active</span>
+                            <span class="stat-label">Activity</span>
+                        </div>
+                    </div>
+                    <div class="card-actions">
+                        <button class="btn btn--primary btn-join">Join Community</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="community-card">
+                <div class="card-banner">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=600&auto=format&fit=crop"
+                        alt="Tech">
+                    <div class="card-banner-overlay">
+                        <span class="card-badge">Tech</span>
+                        <span class="card-badge">Networking</span>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <div class="card-header">
+                        <div>
+                            <h3 class="card-title">Junior Devs Unite</h3>
+                            <div class="card-meta">
+                                <span class="material-symbols-outlined" style="font-size: 16px;">location_on</span>
+                                Global
+                            </div>
+                        </div>
+                    </div>
+                    <p class="card-desc">A safe space for junior developers to ask "stupid" questions, share wins, and
+                        find mentors. No gatekeeping allowed.</p>
+                    <div class="card-stats">
+                        <div class="stat-item">
+                            <span class="stat-val">45k</span>
+                            <span class="stat-label">Members</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-val">Viral</span>
+                            <span class="stat-label">Activity</span>
+                        </div>
+                    </div>
+                    <div class="card-actions">
+                        <button class="btn btn--primary btn-join">Join Community</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="community-card">
+                <div class="card-banner">
+                    <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?q=80&w=600&auto=format&fit=crop"
+                        alt="Art">
+                    <div class="card-banner-overlay">
+                        <span class="card-badge">Art</span>
+                        <span class="card-badge">Workshop</span>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <div class="card-header">
+                        <div>
+                            <h3 class="card-title">Sketch & Coffee</h3>
+                            <div class="card-meta">
+                                <span class="material-symbols-outlined" style="font-size: 16px;">location_on</span>
+                                South Jakarta
+                            </div>
+                        </div>
+                    </div>
+                    <p class="card-desc">Casual sketching sessions in different cafes around Jaksel. Bring your
+                        sketchbook, we'll buy the coffee.</p>
+                    <div class="card-stats">
+                        <div class="stat-item">
+                            <span class="stat-val">850</span>
+                            <span class="stat-label">Members</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-val">Moderate</span>
+                            <span class="stat-label">Activity</span>
+                        </div>
+                    </div>
+                    <div class="card-actions">
+                        <button class="btn btn--primary btn-join">Join Community</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="community-card">
+                <div class="card-banner">
+                    <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop"
+                        alt="Music">
+                    <div class="card-banner-overlay">
+                        <span class="card-badge">Music</span>
+                        <span class="card-badge">Jamming</span>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <div class="card-header">
+                        <div>
+                            <h3 class="card-title">Indie Music Collab</h3>
+                            <div class="card-meta">
+                                <span class="material-symbols-outlined" style="font-size: 16px;">location_on</span>
+                                Online
+                            </div>
+                        </div>
+                    </div>
+                    <p class="card-desc">Finding bandmates made easy. Share your demos, find vocalists, or just jam
+                        online. All genres welcome.</p>
+                    <div class="card-stats">
+                        <div class="stat-item">
+                            <span class="stat-val">15.2k</span>
+                            <span class="stat-label">Members</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-val">Active</span>
+                            <span class="stat-label">Activity</span>
+                        </div>
+                    </div>
+                    <div class="card-actions">
+                        <button class="btn btn--primary btn-join">Join Community</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="community-card">
+                <div class="card-banner">
+                    <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?q=80&w=600&auto=format&fit=crop"
+                        alt="Food">
+                    <div class="card-banner-overlay">
+                        <span class="card-badge">Lifestyle</span>
+                        <span class="card-badge">Food</span>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <div class="card-header">
+                        <div>
+                            <h3 class="card-title">Street Food Hunters</h3>
+                            <div class="card-meta">
+                                <span class="material-symbols-outlined" style="font-size: 16px;">location_on</span>
+                                Surabaya
+                            </div>
+                        </div>
+                    </div>
+                    <p class="card-desc">Exploring the best hidden culinary gems in Surabaya. Warning: High calorie
+                        content ahead!</p>
+                    <div class="card-stats">
+                        <div class="stat-item">
+                            <span class="stat-val">2.1k</span>
+                            <span class="stat-label">Members</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-val">Very Active</span>
+                            <span class="stat-label">Activity</span>
+                        </div>
+                    </div>
+                    <div class="card-actions">
+                        <button class="btn btn--primary btn-join">Join Community</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <div class="navbar__logo-icon navbar__logo-icon--sm">
+                        <span class="material-symbols-outlined" style="font-size: 14px;">groups</span>
+                    </div>
+                    <span class="footer__logo-text">JOOMPA</span>
+                </div>
+
+                <div class="footer__links">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                    <a href="#">Safety</a>
+                    <a href="#">Contact</a>
+                </div>
+
+                <div class="footer__social">
+                    <div class="social-icon">Ig</div>
+                    <div class="social-icon">X</div>
+                    <div class="social-icon">Tt</div>
+                </div>
+            </div>
+
+            <div class="footer__copyright">
+                © 2024 JOOMPA Inc. All rights reserved.
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

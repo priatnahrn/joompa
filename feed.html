@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Feed - JOOMPA</title>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <!-- Material Symbols -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/feed.css">
+</head>
+
+<body class="feed-page">
+
+    <!-- Top Navigation Bar -->
+    <header class="feed-header">
+        <div class="container feed-header__container">
+            <!-- Logo -->
+            <a href="index.html" class="navbar__brand">
+                <div class="navbar__logo-icon">
+                    <span class="material-symbols-outlined">diversity_2</span>
+                </div>
+                <h2 class="navbar__logo-text hide-mobile">JOOMPA</h2>
+            </a>
+
+            <!-- Search Bar -->
+            <div class="header-search">
+                <div class="header-search__box">
+                    <span class="material-symbols-outlined" style="color: var(--color-gray-500);">search</span>
+                    <input type="text" class="header-search__input"
+                        placeholder="Search communities, hobbies, or friends...">
+                </div>
+            </div>
+
+            <!-- Right Actions -->
+            <div class="header-actions">
+                <button class="btn-icon">
+                    <span class="material-symbols-outlined">notifications</span>
+                    <span class="notification-dot"></span>
+                </button>
+                <button class="btn-icon lg-hidden">
+                    <!-- Visible on mobile only if needed, but search bar handles it for now on desktop -->
+                    <span class="material-symbols-outlined">search</span>
+                </button>
+                <img src="https://i.pravatar.cc/150?u=alex" alt="Profile" class="profile-avatar-sm">
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Layout -->
+    <div class="container feed-layout">
+
+        <!-- Left Sidebar (Navigation) -->
+        <aside class="feed-sidebar-left">
+            <div class="user-mini-profile">
+                <img src="https://i.pravatar.cc/150?u=alex" alt="Alex" class="profile-avatar-sm"
+                    style="width: 48px; height: 48px;">
+                <div>
+                    <h4 style="font-weight: bold; font-size: 1rem;">Alex Rivera</h4>
+                    <p style="font-size: 0.75rem; color: var(--color-gray-500);">@arivera • 324 Friends</p>
+                </div>
+            </div>
+
+            <nav class="feed-nav">
+                <a href="#" class="feed-nav-item feed-nav-item--active">
+                    <span class="material-symbols-outlined">feed</span>
+                    Feed
+                </a>
+                <a href="#" class="feed-nav-item">
+                    <span class="material-symbols-outlined">groups</span>
+                    My Communities
+                </a>
+                <a href="#" class="feed-nav-item">
+                    <span class="material-symbols-outlined">chat_bubble</span>
+                    Messages
+                    <span class="badge-count">3</span>
+                </a>
+                <a href="#" class="feed-nav-item">
+                    <span class="material-symbols-outlined">event</span>
+                    Events
+                </a>
+                <a href="explore.html" class="feed-nav-item">
+                    <span class="material-symbols-outlined">explore</span>
+                    Explore
+                </a>
+            </nav>
+
+            <div class="divider"></div>
+
+            <button class="btn btn--primary" style="width: 100%; justify-content: center; margin-top: 16px;">
+                <span class="material-symbols-outlined">add_circle</span>
+                Create Community
+            </button>
+        </aside>
+
+        <!-- Center Feed -->
+        <main class="feed-stream">
+            <!-- Headline -->
+            <div class="feed-welcome">
+                <h2>Good Morning, Alex!<br><span>Here's what's happening.</span></h2>
+            </div>
+
+            <!-- Composer -->
+            <div class="feed-composer">
+                <img src="https://i.pravatar.cc/150?u=alex" alt="Alex" class="profile-avatar-sm">
+                <div class="composer-input-area">
+                    <textarea class="composer-textarea" rows="2"
+                        placeholder="Share something with your community..."></textarea>
+                    <div class="composer-actions">
+                        <div class="composer-tools">
+                            <button class="tool-btn" title="Photo/Video">
+                                <span class="material-symbols-outlined">image</span>
+                            </button>
+                            <button class="tool-btn" title="Poll">
+                                <span class="material-symbols-outlined">bar_chart</span>
+                            </button>
+                            <button class="tool-btn" title="Event">
+                                <span class="material-symbols-outlined">calendar_add_on</span>
+                            </button>
+                        </div>
+                        <button class="btn btn--primary btn--sm">Post</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Feed Card 1: Image Gallery -->
+            <article class="feed-card">
+                <div class="feed-card__header">
+                    <div class="poster-info">
+                        <div class="community-icon" style="background-color: #ffedd5; color: #ea580c;">
+                            <span class="material-symbols-outlined">camera</span>
+                        </div>
+                        <div class="poster-details">
+                            <h3>Analog Photography Club</h3>
+                            <p>Posted by Sarah • 2h ago</p>
+                        </div>
+                    </div>
+                    <button class="btn-icon" style="width: 32px; height: 32px;">
+                        <span class="material-symbols-outlined">more_horiz</span>
+                    </button>
+                </div>
+
+                <div class="feed-card__content">
+                    <p class="post-text">Found some amazing light downtown yesterday. The new Portra 400 rolls are
+                        giving such warm tones! 📸✨</p>
+
+                    <div class="post-media-grid">
+                        <img src="https://images.unsplash.com/photo-1447958272669-9c562446304f?q=80&w=800&auto=format&fit=crop"
+                            alt="Photo 1" class="media-item media-main">
+                        <div class="media-stack">
+                            <img src="https://images.unsplash.com/photo-1452587925703-a775a17e138c?q=80&w=400&auto=format&fit=crop"
+                                alt="Photo 2" class="media-item">
+                            <div class="media-item media-count-overlay">
+                                <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?q=80&w=400&auto=format&fit=crop"
+                                    alt="Photo 3" style="width: 100%; height: 100%; object-fit: cover;">
+                                <div class="overlay-text">+4</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="feed-card__footer">
+                    <button class="action-btn">
+                        <span class="material-symbols-outlined">favorite</span> 248
+                    </button>
+                    <button class="action-btn">
+                        <span class="material-symbols-outlined">chat_bubble</span> 42
+                    </button>
+                    <button class="action-btn">
+                        <span class="material-symbols-outlined">share</span> Share
+                    </button>
+                </div>
+            </article>
+
+            <!-- Feed Card 2: Event -->
+            <article class="feed-card">
+                <div class="feed-card__content" style="padding-top: 20px;">
+                    <!-- Banner inside content for flow -->
+                    <div class="event-banner">
+                        <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?q=80&w=800&auto=format&fit=crop"
+                            alt="Hiking">
+                        <div class="event-date-badge">
+                            <span class="date-month">Oct</span>
+                            <span class="date-day">14</span>
+                        </div>
+                    </div>
+
+                    <div class="event-details">
+                        <div style="display: flex; justify-content: space-between; align-items: start;">
+                            <div>
+                                <h3 style="font-size: 1.125rem; font-weight: bold; color: var(--color-black);">Sunset
+                                    Hike at Rattlesnake Ledge</h3>
+                                <div class="event-location">
+                                    <span class="material-symbols-outlined" style="font-size: 16px;">location_on</span>
+                                    North Bend, WA
+                                </div>
+                            </div>
+                            <!-- Attendees -->
+                            <div class="attendee-pile">
+                                <img src="https://i.pravatar.cc/150?u=1" class="attendee-img">
+                                <img src="https://i.pravatar.cc/150?u=2" class="attendee-img">
+                                <div class="attendee-more">+12</div>
+                            </div>
+                        </div>
+
+                        <p class="post-text" style="margin-top: 12px; margin-bottom: 0;">Join us for a moderate hike to
+                            catch the sunset! We'll meet at the trailhead at 4 PM. Bring water and a headlamp.</p>
+                    </div>
+
+                    <button class="btn btn-event-action">
+                        <span class="material-symbols-outlined">check_circle</span>
+                        I'm Going
+                    </button>
+                </div>
+
+                <div class="feed-card__footer"
+                    style="margin-top: 16px; background-color: var(--color-gray-50); border-top: 1px solid var(--color-gray-100); padding: 10px 20px;">
+                    <div
+                        style="display: flex; align-items: center; gap: 8px; font-size: 0.75rem; color: var(--color-gray-500); font-weight: bold;">
+                        <span class="material-symbols-outlined" style="font-size: 16px;">group</span>
+                        Hosted by Hikers of Seattle
+                    </div>
+                </div>
+            </article>
+
+            <!-- Feed Card 3: Poll -->
+            <article class="feed-card">
+                <div class="feed-card__header">
+                    <div class="poster-info">
+                        <div class="community-icon" style="background-color: #fce7f3; color: #be185d;">
+                            <span class="material-symbols-outlined">tv</span>
+                        </div>
+                        <div class="poster-details">
+                            <h3>Anime Enthusiasts</h3>
+                            <p>Posted by Kenji • 5h ago</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="feed-card__content">
+                    <h4 style="font-size: 1.125rem; font-weight: bold; margin-bottom: 16px;">Best Fall 2023 Season
+                        Opener? 🤔</h4>
+
+                    <div class="poll-option">
+                        <div class="poll-progress-bar" style="width: 65%;"></div>
+                        <div class="poll-content">
+                            <input type="radio" name="poll1" checked class="poll-radio">
+                            <span class="poll-label">Frieren: Beyond Journey's End</span>
+                            <span class="poll-percent">65%</span>
+                        </div>
+                    </div>
+
+                    <div class="poll-option">
+                        <div class="poll-progress-bar" style="width: 20%;"></div>
+                        <div class="poll-content">
+                            <input type="radio" name="poll1" class="poll-radio">
+                            <span class="poll-label">Jujutsu Kaisen S2</span>
+                            <span class="poll-percent">20%</span>
+                        </div>
+                    </div>
+
+                    <div class="poll-option">
+                        <div class="poll-progress-bar" style="width: 15%;"></div>
+                        <div class="poll-content">
+                            <input type="radio" name="poll1" class="poll-radio">
+                            <span class="poll-label">Spy x Family S2</span>
+                            <span class="poll-percent">15%</span>
+                        </div>
+                    </div>
+
+                    <div class="poll-meta">2,304 votes • 3 days left</div>
+                </div>
+
+                <div class="feed-card__footer">
+                    <button class="action-btn">
+                        <span class="material-symbols-outlined">favorite</span> 128
+                    </button>
+                    <button class="action-btn">
+                        <span class="material-symbols-outlined">chat_bubble</span> Discussion (56)
+                    </button>
+                </div>
+            </article>
+
+        </main>
+
+        <!-- Right Sidebar (Discovery) -->
+        <aside class="feed-sidebar-right">
+            <!-- Trending Widget -->
+            <div class="sidebar-widget">
+                <h3 class="widget-title">
+                    <span class="material-symbols-outlined" style="color: var(--color-primary-500);">trending_up</span>
+                    Trending Communities
+                </h3>
+                <div class="widget-list">
+                    <!-- Item 1 -->
+                    <div class="widget-item">
+                        <div class="item-info">
+                            <img src="https://images.unsplash.com/photo-1461301214746-1e790926d323?q=80&w=200&auto=format&fit=crop"
+                                alt="Pottery" class="item-img">
+                            <div class="item-text">
+                                <h4>The Pottery Studio</h4>
+                                <p>12k members</p>
+                            </div>
+                        </div>
+                        <button class="btn-icon-small">
+                            <span class="material-symbols-outlined">add</span>
+                        </button>
+                    </div>
+                    <!-- Item 2 -->
+                    <div class="widget-item">
+                        <div class="item-info">
+                            <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?q=80&w=200&auto=format&fit=crop"
+                                alt="Code" class="item-img">
+                            <div class="item-text">
+                                <h4>UX/UI Designers</h4>
+                                <p>8.5k members</p>
+                            </div>
+                        </div>
+                        <button class="btn-icon-small">
+                            <span class="material-symbols-outlined">add</span>
+                        </button>
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="widget-item">
+                        <div class="item-info">
+                            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=200&auto=format&fit=crop"
+                                alt="Gym" class="item-img">
+                            <div class="item-text">
+                                <h4>Powerlifting 101</h4>
+                                <p>5k members</p>
+                            </div>
+                        </div>
+                        <button class="btn-icon-small">
+                            <span class="material-symbols-outlined">add</span>
+                        </button>
+                    </div>
+                </div>
+                <button
+                    style="width: 100%; margin-top: 16px; font-size: 0.8rem; color: var(--color-primary-600); font-weight: bold; background: none; border: none; cursor: pointer;">
+                    View More Recommendations
+                </button>
+            </div>
+
+            <!-- Suggested People -->
+            <div class="sidebar-widget">
+                <h3 class="widget-title">Suggested People</h3>
+                <div class="widget-list">
+                    <div class="widget-item">
+                        <div class="item-info">
+                            <img src="https://i.pravatar.cc/150?u=marcus" class="item-img" style="border-radius: 50%;">
+                            <div class="item-text">
+                                <h4>Marcus Chen</h4>
+                                <p>Follows Hikers of Seattle</p>
+                            </div>
+                        </div>
+                        <button class="btn-follow">Follow</button>
+                    </div>
+                    <div class="widget-item">
+                        <div class="item-info">
+                            <img src="https://i.pravatar.cc/150?u=elena" class="item-img" style="border-radius: 50%;">
+                            <div class="item-text">
+                                <h4>Elena Rodriguez</h4>
+                                <p>In 3 of your groups</p>
+                            </div>
+                        </div>
+                        <button class="btn-follow">Follow</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sidebar-footer-links">
+                <a href="#">About</a> •
+                <a href="#">Privacy</a> •
+                <a href="#">Terms</a> •
+                <a href="#">Guidelines</a>
+                <span style="display: block; width: 100%; margin-top: 8px;">© 2024 JOOMPA Inc.</span>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Mobile FAB -->
+    <button class="fab-mobile">
+        <span class="material-symbols-outlined">add</span>
+    </button>
+
+</body>
+
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account - JOOMPA</title>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <!-- Material Symbols -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+
+<body class="auth-page">
+    <div class="auth-container">
+        <!-- Form Section -->
+        <div class="auth-content">
+            <div class="auth-header">
+                <a href="index.html" class="auth-logo">
+                    <div class="auth-logo-icon">
+                        <span class="material-symbols-outlined">groups</span>
+                    </div>
+                    <span class="auth-logo-text">JOOMPA</span>
+                </a>
+                <h1 class="auth-title">Create your account</h1>
+                <p class="auth-subtitle">Already have an account? <a href="login.html">Log in</a></p>
+            </div>
+
+            <form action="choose-interests.html" class="auth-form">
+                <div class="form-group">
+                    <label for="name" class="form-label">Full Name</label>
+                    <input type="text" id="name" class="form-input" placeholder="e.g. Alex Chen" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email" class="form-label">Email Address</label>
+                    <input type="email" id="email" class="form-input" placeholder="name@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password" class="form-label">Password</label>
+                    <input type="password" id="password" class="form-input" placeholder="••••••••" required>
+                </div>
+
+                <button type="submit" class="btn btn--primary btn--lg" style="width: 100%;">Create Account</button>
+            </form>
+
+            <div class="auth-divider">
+                <span>Or continue with</span>
+            </div>
+
+            <div class="social-buttons">
+                <button class="btn-social">
+                    <img src="https://www.svgrepo.com/show/475656/google-color.svg" alt="Google" width="20">
+                    Google
+                </button>
+                <button class="btn-social">
+                    <img src="https://www.svgrepo.com/show/475689/twitter-color.svg" alt="Twitter" width="20">
+                    Twitter
+                </button>
+            </div>
+        </div>
+
+        <!-- Decor Section -->
+        <div class="auth-decor">
+            <div class="auth-decor__bg-blob auth-decor__blob-1"></div>
+            <div class="auth-decor__bg-blob auth-decor__blob-2"></div>
+
+            <div class="auth-decor__content">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAes9U_XTH2Zxa-c17nk0Y-akKfpXO3kVXO_DtlJ9VQ05AcRtsuC2f_GqlssLQt2TFlXC3ef3xt2qH-lAzPgc-JZ946UoNQP_C43PMQhhA5osNh_BAnC_1cXmNVyd-IT7Lks7q2Gcsrj-Xp7RXmo0H_23R6JV8Wb9Aefchuhl2uRmoaAYilEX2RNb1gs3cQ19tf9YUeksp_OqDBJGKNaEniDo6fNN_C6EQP_cWTxjfrVqD3s-zDULiZ9ou109ySGlRuwnTnCX4hkK3Z"
+                    alt="Community" class="decor-image">
+                <h2 class="decor-quote">"I found my hiking crew in less than a week!"</h2>
+                <p class="decor-author">Sarah, Joined 2 days ago</p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

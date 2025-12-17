@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Choose Interests - JOOMPA</title>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <!-- Material Symbols -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/onboarding.css">
+</head>
+
+<body class="onboarding-page">
+    <!-- Navbar (Simplified for Onboarding) -->
+    <nav class="navbar navbar--onboarding">
+        <div class="container navbar__container">
+            <div class="navbar__brand">
+                <div class="navbar__logo-icon">
+                    <span class="material-symbols-outlined">groups</span>
+                </div>
+                <h2 class="navbar__logo-text">JOOMPA</h2>
+            </div>
+
+            <button class="btn btn--secondary btn--sm">Skip for now</button>
+        </div>
+    </nav>
+
+    <main class="container onboarding-main">
+        <div class="onboarding-content">
+            <!-- Progress -->
+            <div class="progress-section">
+                <div class="progress-info">
+                    <span class="step-count">Step 2 of 4</span>
+                    <span class="step-name">Profile Setup</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-bar__fill" style="width: 50%;"></div>
+                </div>
+            </div>
+
+            <!-- Header -->
+            <div class="onboarding-header">
+                <h1 class="onboarding-title">What makes you <span class="text-primary">tick?</span></h1>
+                <p class="onboarding-subtitle">Select at least 3 interests to help us personalize your feed and find
+                    your crowd.</p>
+            </div>
+
+            <!-- Search -->
+            <div class="search-wrapper">
+                <span class="material-symbols-outlined search-icon">search</span>
+                <input type="text" class="search-input" placeholder="Search interests (e.g. Photography, Hiking)">
+            </div>
+
+            <!-- Tabs -->
+            <div class="category-tabs-container">
+                <div class="category-tabs">
+                    <button class="tab-btn tab-btn--active">
+                        <span class="material-symbols-outlined tab-icon">public</span>
+                        <span class="tab-label">All</span>
+                    </button>
+                    <button class="tab-btn">
+                        <span class="material-symbols-outlined tab-icon">sports_basketball</span>
+                        <span class="tab-label">Sports</span>
+                    </button>
+                    <button class="tab-btn">
+                        <span class="material-symbols-outlined tab-icon">palette</span>
+                        <span class="tab-label">Arts</span>
+                    </button>
+                    <button class="tab-btn">
+                        <span class="material-symbols-outlined tab-icon">local_cafe</span>
+                        <span class="tab-label">Lifestyle</span>
+                    </button>
+                    <button class="tab-btn">
+                        <span class="material-symbols-outlined tab-icon">computer</span>
+                        <span class="tab-label">Tech</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Interest Grid -->
+            <div class="interest-grid">
+                <!-- Active Item -->
+                <div class="interest-card interest-card--active">
+                    <div class="interest-card__check">
+                        <span class="material-symbols-outlined">check_circle</span>
+                    </div>
+                    <span class="material-symbols-outlined interest-card__icon">sports_basketball</span>
+                    <span class="interest-card__label">Basketball</span>
+                </div>
+
+                <!-- Active Item -->
+                <div class="interest-card interest-card--active">
+                    <div class="interest-card__check">
+                        <span class="material-symbols-outlined">check_circle</span>
+                    </div>
+                    <span class="material-symbols-outlined interest-card__icon">local_florist</span>
+                    <span class="interest-card__label">Yoga</span>
+                </div>
+
+                <!-- Default Items -->
+                <div class="interest-card">
+                    <div class="interest-card__add">
+                        <span class="material-symbols-outlined">add_circle</span>
+                    </div>
+                    <span class="material-symbols-outlined interest-card__icon">sports_esports</span>
+                    <span class="interest-card__label">E-sports</span>
+                </div>
+
+                <div class="interest-card">
+                    <div class="interest-card__add">
+                        <span class="material-symbols-outlined">add_circle</span>
+                    </div>
+                    <span class="material-symbols-outlined interest-card__icon">photo_camera</span>
+                    <span class="interest-card__label">Photography</span>
+                </div>
+
+                <div class="interest-card">
+                    <div class="interest-card__add">
+                        <span class="material-symbols-outlined">add_circle</span>
+                    </div>
+                    <span class="material-symbols-outlined interest-card__icon">brush</span>
+                    <span class="interest-card__label">Digital Art</span>
+                </div>
+
+                <div class="interest-card">
+                    <div class="interest-card__add">
+                        <span class="material-symbols-outlined">add_circle</span>
+                    </div>
+                    <span class="material-symbols-outlined interest-card__icon">filter_vintage</span>
+                    <span class="interest-card__label">Pottery</span>
+                </div>
+
+                <!-- Active Item -->
+                <div class="interest-card interest-card--active">
+                    <div class="interest-card__check">
+                        <span class="material-symbols-outlined">check_circle</span>
+                    </div>
+                    <span class="material-symbols-outlined interest-card__icon">flight</span>
+                    <span class="interest-card__label">Travel</span>
+                </div>
+
+                <div class="interest-card">
+                    <div class="interest-card__add">
+                        <span class="material-symbols-outlined">add_circle</span>
+                    </div>
+                    <span class="material-symbols-outlined interest-card__icon">restaurant</span>
+                    <span class="interest-card__label">Foodie</span>
+                </div>
+
+                <div class="interest-card">
+                    <div class="interest-card__add">
+                        <span class="material-symbols-outlined">add_circle</span>
+                    </div>
+                    <span class="material-symbols-outlined interest-card__icon">shopping_bag</span>
+                    <span class="interest-card__label">Thrift Shop</span>
+                </div>
+
+                <div class="interest-card">
+                    <div class="interest-card__add">
+                        <span class="material-symbols-outlined">add_circle</span>
+                    </div>
+                    <span class="material-symbols-outlined interest-card__icon">terminal</span>
+                    <span class="interest-card__label">Coding</span>
+                </div>
+
+                <div class="interest-card">
+                    <div class="interest-card__add">
+                        <span class="material-symbols-outlined">add_circle</span>
+                    </div>
+                    <span class="material-symbols-outlined interest-card__icon">currency_bitcoin</span>
+                    <span class="interest-card__label">Crypto</span>
+                </div>
+
+                <div class="interest-card">
+                    <div class="interest-card__add">
+                        <span class="material-symbols-outlined">add_circle</span>
+                    </div>
+                    <span class="material-symbols-outlined interest-card__icon">devices</span>
+                    <span class="interest-card__label">Gadgets</span>
+                </div>
+
+                <div class="interest-card">
+                    <div class="interest-card__add">
+                        <span class="material-symbols-outlined">add_circle</span>
+                    </div>
+                    <span class="material-symbols-outlined interest-card__icon">music_note</span>
+                    <span class="interest-card__label">Live Music</span>
+                </div>
+
+                <div class="interest-card">
+                    <div class="interest-card__add">
+                        <span class="material-symbols-outlined">add_circle</span>
+                    </div>
+                    <span class="material-symbols-outlined interest-card__icon">pets</span>
+                    <span class="interest-card__label">Pets</span>
+                </div>
+
+                <div class="interest-card interest-card--custom">
+                    <span class="material-symbols-outlined interest-card__icon">add</span>
+                    <span class="interest-card__label">Add your own</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Floating Footer -->
+    <footer class="floating-footer">
+        <div class="container floating-footer__container">
+            <button class="btn btn--soft-primary btn--icon-left hide-mobile">
+                <span class="material-symbols-outlined">casino</span>
+                Surprise Me
+            </button>
+
+            <div class="floating-footer__actions">
+                <span class="selection-count">3 selected</span>
+                <a href="feed.html" class="btn btn--primary btn--lg btn--icon-right" style="text-decoration: none;">
+                    Continue
+                    <span class="material-symbols-outlined">arrow_forward</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

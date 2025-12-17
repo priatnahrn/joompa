@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+
+:root {
+    /* =========================
+     FONT FAMILY
+  ========================== */
+    --font-primary: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-heading: 'Plus Jakarta Sans', sans-serif;
+
+    /* =========================
+     FONT WEIGHT
+  ========================== */
+    --fw-regular: 400;
+    --fw-medium: 500;
+    --fw-semibold: 600;
+    --fw-bold: 700;
+    --fw-extrabold: 800;
+
+    /* =========================
+     PRIMARY COLORS
+     (Updated to match new Design)
+  ========================== */
+    --color-primary-500: #8c2bee;
+    --color-primary-600: #7a1fd6;
+    /* slightly darker for hover */
+    --color-primary-400: #a855f7;
+    /* lighter/accent */
+    --color-primary-100: #f3e8ff;
+    /* soft background */
+    --color-primary-50: #faf8fc;
+    /* page background light */
+
+    /* =========================
+     NEUTRAL COLORS
+  ========================== */
+    --color-black: #140d1b;
+    /* text-main */
+    --color-gray-900: #1f2937;
+    --color-gray-700: #4b5563;
+    --color-gray-600: #6b7280;
+    /* text-light */
+    --color-gray-500: #9ca3af;
+    --color-gray-300: #d1d5db;
+    --color-gray-200: #ede7f3;
+    /* border color */
+    --color-gray-100: #f3f4f6;
+    --color-white: #FFFFFF;
+
+    /* =========================
+     BACKGROUND
+  ========================== */
+    --bg-page: var(--color-primary-50);
+    --bg-card: #FFFFFF;
+    --bg-dark: #191022;
+
+    /* =========================
+     BUTTON
+  ========================== */
+    --btn-primary-bg: var(--color-primary-500);
+    --btn-primary-bg-hover: var(--color-primary-600);
+    --btn-primary-text: #FFFFFF;
+
+    --btn-secondary-bg: #F1F1F1;
+    --btn-secondary-text: #333333;
+    --btn-secondary-border: #DDDDDD;
+
+    /* =========================
+     TEXT
+  ========================== */
+    --text-heading: #1F1F1F;
+    --text-body: #545252;
+    --text-muted: #8C8C8C;
+    --text-inverse: #FFFFFF;
+
+    /* =========================
+     RADIUS
+  ========================== */
+    --radius-sm: 6px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --radius-xl: 20px;
+    --radius-pill: 999px;
+
+    /* =========================
+     SHADOW
+  ========================== */
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.08);
+    --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.1);
+
+    /* =========================
+     TRANSITION
+  ========================== */
+    --transition-fast: 0.2s ease;
+    --transition-default: 0.3s ease;
+}

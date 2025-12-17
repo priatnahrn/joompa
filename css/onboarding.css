@@ -1,0 +1,395 @@
+/* =========================
+   ONBOARDING LAYOUT
+   ========================================= */
+.onboarding-page {
+    background-color: var(--bg-page);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 120px;
+    /* Space for floating footer */
+}
+
+.onboarding-main {
+    max-width: 960px;
+    /* Narrower container for this page */
+    padding-top: 32px;
+}
+
+.onboarding-content {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+/* Navbar Tweaks */
+.navbar--onboarding .navbar__links {
+    display: none;
+    /* Force hide links */
+}
+
+/* =========================
+   PROGRESS BAR
+   ========================================= */
+.progress-section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.step-count {
+    font-size: 0.875rem;
+    font-weight: var(--fw-bold);
+    color: var(--color-primary-500);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.step-name {
+    font-size: 0.875rem;
+    color: var(--color-gray-500);
+}
+
+.progress-bar {
+    width: 100%;
+    height: 8px;
+    background-color: var(--color-primary-100);
+    border-radius: var(--radius-pill);
+    overflow: hidden;
+}
+
+.progress-bar__fill {
+    height: 100%;
+    background-color: var(--color-primary-500);
+    border-radius: var(--radius-pill);
+    transition: width 0.5s ease;
+}
+
+/* =========================
+   HEADER & SEARCH
+   ========================================= */
+.onboarding-header {
+    max-width: 600px;
+}
+
+.onboarding-title {
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: var(--color-black);
+    line-height: 1.2;
+    margin-bottom: 16px;
+}
+
+@media (min-width: 768px) {
+    .onboarding-title {
+        font-size: 3rem;
+    }
+}
+
+.onboarding-subtitle {
+    font-size: 1.125rem;
+    color: var(--color-gray-600);
+    line-height: 1.6;
+}
+
+.search-wrapper {
+    position: relative;
+    max-width: 480px;
+}
+
+.search-icon {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--color-gray-500);
+    font-size: 24px;
+}
+
+.search-input {
+    width: 100%;
+    padding: 16px 16px 16px 52px;
+    border-radius: var(--radius-xl);
+    border: 2px solid transparent;
+    background-color: var(--color-white);
+    font-family: inherit;
+    font-size: 1rem;
+    color: var(--color-black);
+    box-shadow: var(--shadow-sm);
+    outline: none;
+    transition: var(--transition-default);
+}
+
+.search-input:focus {
+    border-color: rgba(140, 43, 238, 0.5);
+    box-shadow: 0 0 0 4px var(--color-primary-100);
+}
+
+/* =========================
+   TABS
+   ========================================= */
+.category-tabs-container {
+    position: sticky;
+    top: 73px;
+    /* Height of navbar + 1px border */
+    z-index: 40;
+    background-color: rgba(250, 248, 252, 0.95);
+    backdrop-filter: blur(8px);
+    margin: 0 -24px;
+    /* Bleed to edges on mobile */
+    padding: 8px 24px 16px;
+    border-bottom: 1px solid var(--color-gray-200);
+}
+
+.category-tabs {
+    display: flex;
+    gap: 24px;
+    overflow-x: auto;
+    padding-bottom: 4px;
+    /* Hide scrollbar */
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.category-tabs::-webkit-scrollbar {
+    display: none;
+}
+
+.tab-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    min-width: 64px;
+    padding-bottom: 8px;
+    border-bottom: 3px solid transparent;
+    color: var(--color-gray-500);
+    transition: var(--transition-default);
+}
+
+.tab-icon {
+    font-size: 28px;
+    transition: transform 0.2s;
+}
+
+.tab-label {
+    font-size: 0.875rem;
+    font-weight: var(--fw-bold);
+}
+
+.tab-btn:hover {
+    color: var(--color-black);
+}
+
+.tab-btn:hover .tab-icon {
+    transform: scale(1.1);
+    color: var(--color-primary-500);
+}
+
+.tab-btn--active {
+    color: var(--color-black);
+    border-bottom-color: var(--color-primary-500);
+}
+
+.tab-btn--active .tab-icon {
+    color: var(--color-primary-500);
+}
+
+/* =========================
+   INTEREST GRID
+   ========================================= */
+.interest-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+@media (min-width: 640px) {
+    .interest-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (min-width: 992px) {
+    .interest-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@media (min-width: 1200px) {
+    .interest-grid {
+        grid-template-columns: repeat(5, 1fr);
+    }
+}
+
+.interest-card {
+    position: relative;
+    background-color: var(--bg-card);
+    border: 1px solid var(--color-gray-200);
+    border-radius: var(--radius-xl);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    cursor: pointer;
+    transition: all 0.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    height: 100%;
+    aspect-ratio: 1;
+}
+
+.interest-card:hover {
+    transform: scale(1.03);
+    border-color: var(--color-primary-500);
+    box-shadow: var(--shadow-md);
+}
+
+.interest-card__icon {
+    font-size: 40px;
+    color: var(--color-gray-700);
+    transition: color 0.2s;
+}
+
+.interest-card:hover .interest-card__icon {
+    color: var(--color-primary-500);
+}
+
+.interest-card__label {
+    font-size: 0.875rem;
+    font-weight: var(--fw-semibold);
+    color: var(--color-gray-700);
+}
+
+/* Active State */
+.interest-card--active {
+    background-color: var(--color-primary-500);
+    border-color: var(--color-primary-500);
+    box-shadow: 0 8px 20px rgba(140, 43, 238, 0.3);
+}
+
+.interest-card--active:hover {
+    border-color: var(--color-primary-500);
+}
+
+.interest-card--active .interest-card__icon,
+.interest-card--active .interest-card__label {
+    color: white;
+}
+
+.interest-card__check,
+.interest-card__add {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    transition: opacity 0.2s;
+}
+
+.interest-card--active .interest-card__check {
+    color: white;
+    opacity: 1;
+}
+
+.interest-card__add {
+    color: var(--color-primary-500);
+    opacity: 0;
+}
+
+.interest-card:hover .interest-card__add {
+    opacity: 1;
+}
+
+/* Custom Add Card */
+.interest-card--custom {
+    background-color: transparent;
+    border: 2px dashed var(--color-gray-300);
+}
+
+.interest-card--custom:hover {
+    border-color: var(--color-primary-500);
+    background-color: var(--color-primary-50);
+}
+
+.interest-card--custom .interest-card__icon {
+    color: var(--color-gray-300);
+    font-size: 32px;
+}
+
+.interest-card--custom:hover .interest-card__icon {
+    color: var(--color-primary-500);
+}
+
+/* =========================
+   FLOATING FOOTER
+   ========================================= */
+.floating-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 50;
+    padding: 40px 24px 24px;
+    background: linear-gradient(to top, var(--bg-page) 60%, transparent);
+    pointer-events: none;
+    /* Let clicks pass through gradient area */
+}
+
+.floating-footer__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    pointer-events: auto;
+    /* Re-enable clicks on content */
+}
+
+.btn--soft-primary {
+    background-color: var(--color-primary-100);
+    color: var(--color-primary-500);
+}
+
+.btn--soft-primary:hover {
+    background-color: #e9d5ff;
+    /* slightly darker primary-100 */
+}
+
+.floating-footer__actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-left: auto;
+}
+
+.selection-count {
+    font-size: 0.875rem;
+    font-weight: var(--fw-medium);
+    color: var(--color-gray-500);
+    display: none;
+}
+
+@media (min-width: 640px) {
+    .selection-count {
+        display: block;
+    }
+
+    .hide-mobile {
+        display: inline-flex;
+    }
+}
+
+.hide-mobile {
+    display: none;
+}
+
+.btn--icon-left {
+    padding-left: 24px;
+}
+
+.btn--icon-right {
+    padding-right: 24px;
+}
